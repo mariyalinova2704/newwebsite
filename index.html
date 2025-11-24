@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Репетитор русского языка — Анна Петрова</title>
+  <style>
+    /* Общие стили */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e0f7e0, #f0f8ff);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to right, #a8e6cf, #dcedc1);
+      padding: 20px 5%;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: #2c3e50;
+      text-shadow: 1px 1px 2px rgba(255,255,255,0.7);
+    }
+
+    nav {
+      background: #c8e6c9;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      margin: 0 15px;
+      padding: 10px 15px;
+      text-decoration: none;
+      color: #4a148c;
+      font-weight: bold;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background: #b39ddb;
+      color: white;
+    }
+
+    section {
+      padding: 40px 10%;
+      margin: 20px auto;
+      max-width: 900px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #558b2f;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .price-list li {
+      background: #e8f5e9;
+      padding: 10px;
+      border-radius: 10px;
+      margin: 10px 0;
+      border-left: 4px solid #8bc34a;
+    }
+
+    .faq-item {
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px dashed #b2dfdb;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .contact-info {
+      text-align: center;
+      font-size: 1.2rem;
+      color: #4a148c;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #d1c4e9;
+      color: #4a148c;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      nav a { display: block; margin: 8px 0; }
+      section { padding: 25px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📚 Мария Петровна — репетитор русского языка</h1>
+    <p>Грамотность, уверенность и любовь к языку — с первого занятия!</p>
+  </header>
+
+  <nav>
+    <a href="#about">Обо мне</a>
+    <a href="#prices">Цены</a>
+    <a href="#conditions">Условия</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>Обо мне</h2>
+      <p>Привет! Меня зовут Мария, и я уже более 8 лет помогаю ученикам всех возрастов освоить русский язык — от школьной программы до подготовки к ЕГЭ и ОГЭ, а также для тех, кто изучает язык как иностранный.</p>
+      <p>✨ Мой подход — индивидуальный, дружелюбный и ориентированный на результат. Я верю, что каждый может полюбить родной язык, если подать его правильно!</p>
+    </section>
+
+    <section id="prices">
+      <h2>Стоимость занятий</h2>
+      <ul class="price-list">
+        <li>🔹 Индивидуальное занятие (60 мин) — <strong>1700 ₽</strong></li>
+        <li>🔹 Мини-группа (2–3 человека, 60 мин) — <strong>1400 ₽ с человека</strong></li>
+        <li>🔹 Пробное занятие (30 мин) — <strong>бесплатно!</strong></li>
+        <li>🔹 Подготовка к ЕГЭ/ОГЭ — <strong>1700 ₽/час</strong> (включает разбор тестов и сочинений)</li>
+        <li>🔹 Абонемент на 8 занятий — <strong>скидка 8%</strong></li>
+      </ul>
+    </section>
+
+    <section id="conditions">
+      <h2>Условия занятий</h2>
+      <ul>
+        <li>📅 Занятия проходят онлайн (Zoom) или очно в районе м.Комендантский проспект (Санкт-Петербург).</li>
+        <li>🕒 Расписание подбирается индивидуально, свободное время обсуждается лично.</li>
+        <li>📝 Каждому ученику — персональный план обучения и домашние задания с проверкой.</li>
+        <li>💬 Родители при желании получают регулярную обратную связь о прогрессе.</li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>Часто задаваемые вопросы</h2>
+      <div class="faq-item">
+        <strong>В каком возрасте можно начинать занятия?</strong>
+        <p>Я работаю с детьми с 4 класса, подростками и взрослыми. Программа адаптируется под возраст и цели.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Есть ли гарантия результата?</strong>
+        <p>При регулярных занятиях и выполнении домашних заданий — безусловно! </p>
+      </div>
+      <div class="faq-item">
+        <strong>Нужны ли мне учебники?</strong>
+        <p>Я предоставляю весь необходимый материал: презентации, карточки, тесты и авторские методички.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Можно ли просто подтянуть грамматику без подготовки к экзаменам?</strong>
+        <p>Конечно! Занятия могут быть направлены на разговорную речь, письмо, орфографию — как вам нужно.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-info">
+      <h2>Свяжитесь со мной!</h2>
+      <p>✉️ Email: mariya.linova@yandex.ru</p>
+      <p>💬 Telegram / WhatsApp: @mp_lynova</p>
+      <p>Напишите — и уже завтра начнём ваш путь к идеальной грамотности! 🌟</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Мария Петровна — репетитор русского языка. Все права защищены.</p>
+  </footer>
+
+</body>
+</html>
